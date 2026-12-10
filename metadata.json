@@ -1,0 +1,6 @@
+{
+  "name": "BullBearAI",
+  "description": "AI-driven investment debate platform combining real market data, SEC EDGAR 10-K/10-Q RAG retrieval, and three independent AI agents (Bull, Bear, and AI Judge).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
